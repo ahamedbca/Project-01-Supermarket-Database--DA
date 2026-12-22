@@ -1,16 +1,3 @@
--- Project: Supermarket Database Management System
--- Author: Ahamed Hamza
--- Module: DDL
--- Purpose: Create and verify the supermarket database
-
--- Step 1: Create database
-CREATE DATABASE IF NOT EXISTS supermarket_db;
-
--- Step 2: Display available databases
-SHOW DATABASES;
-
--- Step 3: Select database
+-- Fresh installations only. Stop if this database already exists.
+CREATE DATABASE supermarket_db CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci;
 USE supermarket_db;
-
--- Step 4: Verify selected database
-SELECT DATABASE();
